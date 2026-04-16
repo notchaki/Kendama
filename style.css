@@ -1,0 +1,160 @@
+body {
+margin: 0;
+font-family: 'Segoe UI', sans-serif;
+background: #f7f7f7;
+color: #333;
+}
+
+/* Header */
+
+header {
+background: linear-gradient(135deg, #d6001c, #ffffff);
+color: white;
+text-align: center;
+padding: 50px 20px;
+}
+
+header h1 {
+font-size: 40px;
+letter-spacing: 2px;
+}
+
+/* Navigation */
+
+nav {
+background: #111;
+padding: 15px;
+text-align: center;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 20px;
+font-weight: bold;
+transition: 0.3s;
+}
+
+nav a:hover {
+color: #d6001c;
+}
+
+/* Sections */
+
+section {
+background: white;
+margin: 30px auto;
+padding: 30px;
+width: 80%;
+border-radius: 12px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* Titles */
+
+h2 {
+color: #d6001c;
+border-left: 5px solid #d6001c;
+padding-left: 10px;
+}
+
+/* Cards */
+
+.card {
+background: #fafafa;
+padding: 20px;
+margin: 15px 0;
+border-radius: 10px;
+border-left: 5px solid #d6001c;
+transition: 0.3s;
+}
+
+.card:hover {
+transform: translateY(-5px);
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Images */
+
+.image {
+width: 100%;
+max-width: 500px;
+display: block;
+margin: 20px auto;
+border-radius: 10px;
+}
+
+/* Gallery */
+
+.gallery {
+display: flex;
+gap: 20px;
+justify-content: center;
+flex-wrap: wrap;
+}
+
+.gallery img {
+width: 250px;
+border-radius: 10px;
+transition: 0.3s;
+}
+
+.gallery img:hover {
+transform: scale(1.05);
+}
+
+/* Footer */
+
+footer {
+background: #111;
+color: white;
+text-align: center;
+padding: 20px;
+margin-top: 30px;
+}
+
+/* Japanese feeling */
+
+section {
+border-top: 4px solid #d6001c;
+}
+.sakura {
+position: fixed;
+top: -50px;
+width: 100%;
+height: 100%;
+pointer-events: none;
+overflow: hidden;
+z-index: 9999;
+}
+.tiktok-grid {
+display: grid !important;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+justify-items: center;
+align-items: start;
+}
+
+/* minden videó fix méret */
+.tiktok-item {
+width: 325px;
+display: flex;
+justify-content: center;
+}
+
+/* TikTok embed teljes szélesség */
+.tiktok-embed {
+width: 100% !important;
+min-width: 325px;
+}
+@media (max-width: 1000px) {
+.tiktok-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (max-width: 650px) {
+.tiktok-grid {
+grid-template-columns: 1fr;
+}
+}
